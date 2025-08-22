@@ -578,3 +578,5 @@ Extras dependencies can be installed via `pip install -e ".[NAME]"`
   url          = {https://zenodo.org/records/10256836}
 }
 ```
+
+Maintained by @damodar9062
